@@ -1,8 +1,8 @@
-# MyIPTV : téléchargements
+# Kanapeo : téléchargements
 
-Ce dépôt contient uniquement les fichiers d'installation de MyIPTV pour Android TV, Fire TV, téléphone et tablette.
+Ce dépôt contient uniquement les fichiers d'installation de Kanapeo pour Android TV, Fire TV, téléphone et tablette.
 
-MyIPTV est un lecteur. L'application ne fournit aucune chaîne, aucun film et aucun abonnement : elle lit l'abonnement que
+Kanapeo est un lecteur. L'application ne fournit aucune chaîne, aucun film et aucun abonnement : elle lit l'abonnement que
 vous possédez déjà.
 
 ## Installer
@@ -11,9 +11,9 @@ Ouvrez la [dernière version](../../releases/latest) et téléchargez :
 
 | Fichier | Pour |
 |---|---|
-| `MyIPTV-universal.apk` | tous les appareils ; à prendre en cas de doute |
-| `MyIPTV-…-arm64-v8a.apk` | la plupart des téléphones et tablettes, plus léger |
-| `MyIPTV-…-armeabi-v7a.apk` | la plupart des Fire TV et des box Android TV, plus léger |
+| `Kanapeo-universal.apk` | tous les appareils ; à prendre en cas de doute |
+| `Kanapeo-…-arm64-v8a.apk` | la plupart des téléphones et tablettes, plus léger |
+| `Kanapeo-…-armeabi-v7a.apk` | la plupart des Fire TV et des box Android TV, plus léger |
 
 Android demande d'autoriser l'installation la première fois. Ensuite, l'application propose elle-même les nouvelles versions.
 
